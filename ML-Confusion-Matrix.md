@@ -1,11 +1,22 @@
-image
-<img width="488" alt="image_5baaeac4c0" src="https://github.com/bluesparkmd/AI137/assets/171277254/b0d1cc6e-5c15-4d47-9c65-31a5842087af">
+Confusion Matrix
 
-_**True Positive (TP) - Your model predicted the positive class. For example, identifying a spam email as spam.**_
+![Basic-Confusion-matrix](https://github.com/bluesparkmd/AI137/assets/171277254/cf2ebce2-7d0d-4c9f-b441-a5be0be5a6c8)
 
-_**True Negative (TN) - Your model correctly predicted the negative class. For example, identifying a regular email as not spam.**_
+The actual values on the top are what the patient has.
+For example patient has covid or does not have covid
+This is also called the target variable in the ML world
+The predicted values on the left are the test results. For example the swab you do at home to check if you have covid.
+The simple home covid test is either positive or negative. 
 
-_**False Positive (FP) - Your model incorrectly predicted the positive class. For example, identifying a regular email as spam.**_
+Let start with a simple generic example
+True Positive (TP) = 60, test was positive and the patient had the disease.
 
-_**False Negative (FN) - Your model incorrectly predicted the negative class. For example, identifying a spam email as a regular email.**_
+True Negative (TN) = 100, test was negative and the patient did not have the disease
+
+False Positive (FP) = 20, the test was positive but the patient did not have the disease
+
+False Negative (FN) = 20, the test was negative but the patient had the disease
+
+
+
 
