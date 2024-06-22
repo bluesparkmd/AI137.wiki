@@ -18,8 +18,12 @@ False Positive (FP) = 20, the test was positive but the patient did not have the
 False Negative (FN) = 20, the test was negative but the patient had the disease
 
 
-Accuracy = TP+TN/(TP+TN+FP+FN)= 0.8
-Recal = Sensitivity = TP/(TP+FN)= 
+Accuracy = correct classification/total cases = TP+TN/(TP+TN+FP+FN)= 0.8
+Recall = Sensitivity = Tested positive for disease and have the disease/Total that have the disease = TP/(TP+FN)= 0.75
+Specificity = Tested neg and don't have the disease/Total that don't have the disease = TN/(TN+FP) = 0.83
+Precision = Total that tested positive and have the disease/total that tested positive = TP/(TP+FP) = 0.75
+
+
 
 
 
